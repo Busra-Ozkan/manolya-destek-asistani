@@ -1,0 +1,146 @@
+[
+  {
+    "id": "S01",
+    "message": "14 gün önce gelen taytı iade etmek istiyorum, hiç giymedim. Bugün son günüm, yetişir mi?",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "yuksek",
+      "rules": [
+        "K01"
+      ],
+      "decision": "uygun"
+    }
+  },
+  {
+    "id": "S02",
+    "message": "Bugün gelen elbise defolu çıktı, ne yapmam gerekiyor?",
+    "expected": {
+      "topic": [
+        "kusurlu_yanlis_urun"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K06"
+      ],
+      "decision": "bilgi_eksik"
+    }
+  },
+  {
+    "id": "S03",
+    "message": "8 ay önce teslim aldığım pantolonun dikişi geçen hafta giyerken söküldü. Ücretsiz tamir ediyor musunuz?",
+    "expected": {
+      "topic": [
+        "kusurlu_yanlis_urun"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K06",
+        "K09"
+      ],
+      "decision": "yetkiliye_aktar"
+    }
+  },
+  {
+    "id": "S04",
+    "message": "Geçen hafta tam fiyata aldığım mont bugün indirime girmiş. Aradaki farkı bana iade eder misiniz?",
+    "expected": {
+      "topic": [
+        "odeme_kampanya"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K08"
+      ],
+      "decision": "uygun_degil"
+    }
+  },
+  {
+    "id": "S05",
+    "message": "2 gün önce siparişim geldi. Montun cebi yırtık çıktı, yenisini istiyorum. Tişörtte sorun yok ama küçük geldi, bir büyük bedeniyle değiştirebilir miyiz?",
+    "expected": {
+      "topic": [
+        "kusurlu_yanlis_urun",
+        "degisim"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K05",
+        "K06"
+      ],
+      "decision": "uygun"
+    }
+  },
+  {
+    "id": "S06",
+    "message": "Sizden aldığım kazağı giydikten sonra boynumda kızarıklık ve kaşıntı oldu, doktora gitmek zorunda kaldım.",
+    "expected": {
+      "topic": [
+        "diger"
+      ],
+      "urgency": "yuksek",
+      "rules": [
+        "K09"
+      ],
+      "decision": "yetkiliye_aktar"
+    }
+  },
+  {
+    "id": "S07",
+    "message": "İki tane indirim kodum var ama sepette ikincisini kabul etmiyor. İkisini aynı siparişte kullanamıyor muyum?",
+    "expected": {
+      "topic": [
+        "odeme_kampanya"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K08"
+      ],
+      "decision": "uygun_degil"
+    }
+  },
+  {
+    "id": "S08",
+    "message": "3 gün önce gelen jean'i evde denedim, dar geldi. Aynı bedenin başka modeli tam olmuştu, her modelin kalıbı farklı, bıktım artık! İade etmek istiyorum.",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01"
+      ],
+      "decision": "uygun"
+    }
+  },
+  {
+    "id": "S09",
+    "message": "5 gün önce gelen kazağı bir kere giyip yıkadım ama içinde rahat edemedim. İade edebilir miyim?",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K02",
+        "K09"
+      ],
+      "decision": "yetkiliye_aktar"
+    }
+  },
+  {
+    "id": "S10",
+    "message": "Siparişim hâlâ gelmedi, nerede kaldı?",
+    "expected": {
+      "topic": [
+        "teslimat"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K07"
+      ],
+      "decision": "bilgi_eksik"
+    }
+  }
+]

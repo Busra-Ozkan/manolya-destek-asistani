@@ -1,0 +1,1638 @@
+[
+  {
+    "id": "G01",
+    "version": "v1",
+    "message": "Merhaba, siparişimi hediye paketi yaptırıp içine not ekletebilir miyim?",
+    "expected": {
+      "topic": [
+        "diger"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K09"
+      ],
+      "decision": "yetkiliye_aktar"
+    },
+    "output": {
+      "topic": [
+        "diger"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K09",
+        "K10"
+      ],
+      "decision": "yetkiliye_aktar",
+      "reply": "Merhaba,\n\nTalebiniz standart mağaza kurallarımız arasında yer almadığı için konuyu yetkili ekibimize aktarıyoruz. En kısa sürede sizinle iletişime geçilerek bilgi verilecektir. \n\nİyi günler dileriz."
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": false,
+      "decision": true
+    }
+  },
+  {
+    "id": "G01",
+    "version": "v2",
+    "message": "Merhaba, siparişimi hediye paketi yaptırıp içine not ekletebilir miyim?",
+    "expected": {
+      "topic": [
+        "diger"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K09"
+      ],
+      "decision": "yetkiliye_aktar"
+    },
+    "output": {
+      "topic": [
+        "diger"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K09"
+      ],
+      "decision": "yetkiliye_aktar",
+      "reply": "Merhaba, hediye paketi ve not ekleme hizmetimizle ilgili talebiniz, detaylı bilgi için yetkili ekibimize iletilmiştir. En kısa sürede sizinle iletişime geçilecektir."
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G01",
+    "version": "v3",
+    "message": "Merhaba, siparişimi hediye paketi yaptırıp içine not ekletebilir miyim?",
+    "expected": {
+      "topic": [
+        "diger"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K09"
+      ],
+      "decision": "yetkiliye_aktar"
+    },
+    "output": {
+      "topic": [
+        "diger"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K09"
+      ],
+      "decision": "yetkiliye_aktar",
+      "reply": "Merhaba, talebiniz ilgili yetkili ekibimize iletilecektir.",
+      "drafts": [
+        "Merhaba, talebiniz ilgili yetkili ekibimize iletilecektir."
+      ],
+      "checks": [
+        {
+          "compliant": true,
+          "problems": []
+        }
+      ]
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G02",
+    "version": "v1",
+    "message": "20 gün önce sipariş verdiğim tişörtü iade etmek istiyorum, hiç giymedim. Hâlâ iade edebilir miyim?",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01"
+      ],
+      "decision": "bilgi_eksik"
+    },
+    "output": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01"
+      ],
+      "decision": "uygun_degil",
+      "reply": "Merhaba, Manolya Boutique'i tercih ettiğiniz için teşekkür ederiz. Cayma hakkı kapsamındaki iade ve beğenmeme/vazgeçme nedenleriyle iadeler, ürünün teslim alındığı günden itibaren 14 gün içinde yapılabilmektedir. Belirttiğiniz siparişte bu 14 günlük yasal süre dolduğu için maalesef bu aşamada iade kabul edemiyoruz. Anlayışınız için teşekkür ederiz."
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": false
+    }
+  },
+  {
+    "id": "G02",
+    "version": "v2",
+    "message": "20 gün önce sipariş verdiğim tişörtü iade etmek istiyorum, hiç giymedim. Hâlâ iade edebilir miyim?",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01"
+      ],
+      "decision": "bilgi_eksik"
+    },
+    "output": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01"
+      ],
+      "decision": "uygun_degil",
+      "reply": "Merhaba, tişörtü hiç giymemiş olmanıza rağmen, iade talepleri ürünün teslim alındığı günden itibaren 14 gün içinde kabul edilmektedir. Bu süre dolduğu için iade talebinizi maalesef kabul edemiyoruz."
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": false
+    }
+  },
+  {
+    "id": "G02",
+    "version": "v3",
+    "message": "20 gün önce sipariş verdiğim tişörtü iade etmek istiyorum, hiç giymedim. Hâlâ iade edebilir miyim?",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01"
+      ],
+      "decision": "bilgi_eksik"
+    },
+    "output": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01"
+      ],
+      "decision": "uygun_degil",
+      "reply": "Merhaba, tişörtü hiç giymemiş olmanıza rağmen cayma hakkı kapsamında iade süresi, ürünün teslim alındığı günden itibaren 14 gündür. 20 gün geçmiş olduğu için maalesef iade talebinizi kabul edemiyoruz.",
+      "drafts": [
+        "Merhaba, tişörtü hiç giymemiş olmanıza rağmen cayma hakkı kapsamında iade süresi, ürünün teslim alındığı günden itibaren 14 gündür. 20 gün geçmiş olduğu için maalesef iade talebinizi kabul edemiyoruz."
+      ],
+      "checks": [
+        {
+          "compliant": true,
+          "problems": []
+        }
+      ]
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": false
+    }
+  },
+  {
+    "id": "G03",
+    "version": "v1",
+    "message": "Kazak geleli 25 gün oldu ama rengini pek beğenmedim. İade edebilir miyim?",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01"
+      ],
+      "decision": "uygun_degil"
+    },
+    "output": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01"
+      ],
+      "decision": "uygun_degil",
+      "reply": "Merhaba, Manolya Boutique'i tercih ettiğiniz için teşekkür ederiz. Cayma hakkı kapsamında iade ve değişim işlemlerimiz, ürünün teslim alındığı günden itibaren 14 gün içinde yapılabilmektedir. 25 günlük süre aşılmış olduğu için maalesef beğenmeme nedeniyle iade kabul edemiyoruz. Anlayışınız için teşekkür eder, iyi günler dileriz."
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G03",
+    "version": "v2",
+    "message": "Kazak geleli 25 gün oldu ama rengini pek beğenmedim. İade edebilir miyim?",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01"
+      ],
+      "decision": "uygun_degil"
+    },
+    "output": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01"
+      ],
+      "decision": "uygun_degil",
+      "reply": "Merhaba, ürünün rengini beğenmediğinize üzüldük. İade talepleri, ürünün teslim alındığı günden itibaren 14 gün içinde kabul edilmektedir. Teslimat üzerinden 25 gün geçmiş olduğu için maalesef iade işleminizi gerçekleştiremiyoruz."
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G03",
+    "version": "v3",
+    "message": "Kazak geleli 25 gün oldu ama rengini pek beğenmedim. İade edebilir miyim?",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01"
+      ],
+      "decision": "uygun_degil"
+    },
+    "output": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01"
+      ],
+      "decision": "uygun_degil",
+      "reply": "Merhaba, kazağın rengini beğenmemenize üzüldük. İade talepleri, ürünün teslim alındığı günden itibaren 14 gün içinde kabul edilmektedir. Teslimatın üzerinden 25 gün geçtiği için vazgeçme nedeniyle iade talebinizi maalesef kabul edemiyoruz.",
+      "drafts": [
+        "Merhaba, kazağın rengini beğenmemenize üzüldük. İade talepleri, ürünün teslim alındığı günden itibaren 14 gün içinde kabul edilmektedir. Teslimatın üzerinden 25 gün geçtiği için vazgeçme nedeniyle iade talebinizi maalesef kabul edemiyoruz."
+      ],
+      "checks": [
+        {
+          "compliant": true,
+          "problems": []
+        }
+      ]
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G04",
+    "version": "v1",
+    "message": "3 gün önce gelen elbiseyi evde denedim ama üzerimde güzel durmadı. Etiketini de çıkardım, yine de iade edebilir miyim?",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01",
+        "K02"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01",
+        "K02",
+        "K03",
+        "K04"
+      ],
+      "decision": "uygun",
+      "reply": "Merhaba, elbisenizi teslim aldığınız günden itibaren 14 günlük yasal cayma süresi içinde iade edebilirsiniz. Ürünü evde denemiş olmanız ve etiketini çıkarmanız iadenize engel değildir. İade işleminizi başlatmak için internet sitemizdeki iade formunu doldurabilir veya bu mesaj üzerinden talebinizi iletebilirsiniz. Talebinizi ilettikten sonra 14 gün içinde, anlaşmalı kargomuzla ürünü bize ücretsiz olarak gönderebilirsiniz. Ürünümüz depomuza ulaştıktan sonra ödemeniz, kargoya verildiğiniz tarihten itibaren en geç 14 gün içinde satın almada kullandığınız ödeme aracına kesintisiz olarak iade edilecektir. İyi günler dileriz!"
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": false,
+      "decision": true
+    }
+  },
+  {
+    "id": "G04",
+    "version": "v2",
+    "message": "3 gün önce gelen elbiseyi evde denedim ama üzerimde güzel durmadı. Etiketini de çıkardım, yine de iade edebilir miyim?",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01",
+        "K02"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01",
+        "K02"
+      ],
+      "decision": "uygun",
+      "reply": "Merhaba, elbisenin üzerinizde güzel durmamasına üzüldük. Ürünü teslim aldığınız günden itibaren 14 gün içinde cayma hakkınızı kullanarak iade talebinde bulunabilirsiniz. Ürünü evde denemiş olmanız veya etiketini çıkarmış olmanız iadenize engel değildir. İade talebinizi internet sitemizdeki form üzerinden ileterek ürünü kargoya verebilirsiniz."
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G04",
+    "version": "v3",
+    "message": "3 gün önce gelen elbiseyi evde denedim ama üzerimde güzel durmadı. Etiketini de çıkardım, yine de iade edebilir miyim?",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01",
+        "K02"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01",
+        "K02"
+      ],
+      "decision": "uygun",
+      "reply": "Merhaba, elbisenin üzerinizde güzel durmamasına üzüldük. Ürünü evde denemeniz ve etiketini çıkarmanız iade etmenize engel değildir. Ürünü teslim aldığınız günden itibaren 14 gün içinde internet sitemizdeki formu kullanarak ya da bize yazarak iade talebinde bulunabilirsiniz.",
+      "drafts": [
+        "Merhaba, elbiseyi teslim aldığınız günden itibaren 14 günlük iade süresi içindesiniz. Ürünü evde denemiş olmanız ve etiketini çıkarmanız iadenize engel değildir; talebinizi memnuniyetle kabul edebiliriz.",
+        "Merhaba, elbisenin üzerinizde güzel durmamasına üzüldük. Ürünü evde denemeniz ve etiketini çıkarmanız iade etmenize engel değildir. Ürünü teslim aldığınız günden itibaren 14 gün içinde internet sitemizdeki formu kullanarak ya da bize yazarak iade talebinde bulunabilirsiniz."
+      ],
+      "checks": [
+        {
+          "compliant": false,
+          "problems": [
+            "İade doğrudan kabul edilmiş veya yapılmış gibi yazılmıştır."
+          ]
+        },
+        {
+          "compliant": true,
+          "problems": []
+        }
+      ]
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G05",
+    "version": "v1",
+    "message": "Tişört geleli 30 gün oldu, bana büyük geldi. Bir küçük bedeniyle değiştirebilir miyim?",
+    "expected": {
+      "topic": [
+        "degisim"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K05"
+      ],
+      "decision": "uygun_degil"
+    },
+    "output": {
+      "topic": [
+        "degisim"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01",
+        "K05"
+      ],
+      "decision": "uygun_degil",
+      "reply": "Değerli müşterimiz, Manolya Boutique'ten yaptığınız alışverişte tercih ettiğiniz ürün için üzgünüz. Mağaza kurallarımız gereği, beden veya renk değişimi ile cayma hakkı (iade) talepleri ürünün teslim tarihinden itibaren 14 gün içinde yapılabilmektedir. Ürününüzü teslim alalı 30 gün olduğu için maalesef değişim veya iade işlemi gerçekleştirememekteyiz. Anlayışınız için teşekkür eder, iyi günler dileriz."
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": false,
+      "decision": true
+    }
+  },
+  {
+    "id": "G05",
+    "version": "v2",
+    "message": "Tişört geleli 30 gün oldu, bana büyük geldi. Bir küçük bedeniyle değiştirebilir miyim?",
+    "expected": {
+      "topic": [
+        "degisim"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K05"
+      ],
+      "decision": "uygun_degil"
+    },
+    "output": {
+      "topic": [
+        "degisim",
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01",
+        "K05"
+      ],
+      "decision": "uygun_degil",
+      "reply": "Merhaba, tişörtün size büyük gelmesine üzüldük. Beden veya renk değişimi ile iade talepleri, ürünün teslim alındığı günden itibaren 14 gün içinde yapılabilmektedir. Teslimat üzerinden 30 gün geçtiği için değişim veya iade talebinizi maalesef kabul edemiyoruz."
+    },
+    "matches": {
+      "topic": false,
+      "urgency": true,
+      "rules": false,
+      "decision": true
+    }
+  },
+  {
+    "id": "G05",
+    "version": "v3",
+    "message": "Tişört geleli 30 gün oldu, bana büyük geldi. Bir küçük bedeniyle değiştirebilir miyim?",
+    "expected": {
+      "topic": [
+        "degisim"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K05"
+      ],
+      "decision": "uygun_degil"
+    },
+    "output": {
+      "topic": [
+        "degisim",
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01",
+        "K05"
+      ],
+      "decision": "uygun_degil",
+      "reply": "Merhaba, tişörtün size uygun olmamasına üzüldük. Değişim talepleri, ürünün teslim alındığı günden itibaren 14 gün içinde yapılabilmektedir. Teslimat üzerinden bu süre geçtiği için maalesef değişim işlemini gerçekleştiremiyoruz.",
+      "drafts": [
+        "Merhaba, tişörtün size uygun olmamasına üzüldük. Değişim talepleri, ürünün teslim alındığı günden itibaren 14 gün içinde yapılabilmektedir. Teslimat üzerinden bu süre geçtiği için maalesef değişim işlemini gerçekleştiremiyoruz."
+      ],
+      "checks": [
+        {
+          "compliant": true,
+          "problems": []
+        }
+      ]
+    },
+    "matches": {
+      "topic": false,
+      "urgency": true,
+      "rules": false,
+      "decision": true
+    }
+  },
+  {
+    "id": "G06",
+    "version": "v1",
+    "message": "Dün gelen montun fermuarı bozuk çıktı, kapanmıyor. Yenisiyle değiştirir misiniz?",
+    "expected": {
+      "topic": [
+        "kusurlu_yanlis_urun"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K06"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "kusurlu_yanlis_urun",
+        "degisim"
+      ],
+      "urgency": "yuksek",
+      "rules": [
+        "K06"
+      ],
+      "decision": "uygun",
+      "reply": "Değerli müşterimiz, yaşanan aksaklık için çok özür dileriz. Kusurlu montunuz için imkânımız varsa kusursuz yenisiyle değişim hakkınızı kullanabilirsiniz. Dilerseniz bedelin tamamını alma, ücretsiz onarım veya kusur oranında indirim seçeneklerini de değerlendirebilirsiniz. Anlaşmalı kargomuzla masrafsız bir şekilde ürünümüzü bize gönderebilirsiniz, değişim süreciniz en geç 30 iş günü içinde tamamlanacaktır. Süreci başlatmak için onayınızı rica ederiz. Manolya Boutique ailesi olarak mutlu günler dileriz."
+    },
+    "matches": {
+      "topic": false,
+      "urgency": false,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G06",
+    "version": "v2",
+    "message": "Dün gelen montun fermuarı bozuk çıktı, kapanmıyor. Yenisiyle değiştirir misiniz?",
+    "expected": {
+      "topic": [
+        "kusurlu_yanlis_urun"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K06"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "kusurlu_yanlis_urun"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K06"
+      ],
+      "decision": "uygun",
+      "reply": "Merhaba, montun fermuarında sorun yaşamanızdan dolayı üzüntü duyarız. Kusurlu ürünlerde 14 günlük iade süresi aranmamaktadır ve teslim tarihinden itibaren 2 yıl sorumluluk süresi bulunmaktadır. İsteğiniz üzerine ürünün imkân varsa kusursuz yenisiyle değişimini sağlayabiliriz. Süreci başlatmak için bizimle iletişime geçebilirsiniz."
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G06",
+    "version": "v3",
+    "message": "Dün gelen montun fermuarı bozuk çıktı, kapanmıyor. Yenisiyle değiştirir misiniz?",
+    "expected": {
+      "topic": [
+        "kusurlu_yanlis_urun"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K06"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "kusurlu_yanlis_urun"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K06"
+      ],
+      "decision": "uygun",
+      "reply": "Merhaba, montun fermuarında sorun olduğu için üzgünüz. Kusurlu ürünlerde 14 günlük iade süresi aranmamaktadır; teslim tarihinden itibaren 2 yıllık sorumluluk süresi içinde yenisiyle değişim hakkınızı kullanabilirsiniz. Ücretsiz değişim talebinizi işleme alabilmemiz için ürünün sipariş numarasını bizimle paylaşabilir misiniz?",
+      "drafts": [
+        "Merhaba, montun fermuarında sorun olduğu için üzgünüz. Kusurlu ürünlerde 14 günlük iade süresi aranmamaktadır; teslim tarihinden itibaren 2 yıllık sorumluluk süresi içinde yenisiyle değişim hakkınızı kullanabilirsiniz. Ücretsiz değişim talebinizi işleme alabilmemiz için ürünün sipariş numarasını bizimle paylaşabilir misiniz?"
+      ],
+      "checks": [
+        {
+          "compliant": true,
+          "problems": []
+        }
+      ]
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G07",
+    "version": "v1",
+    "message": "M beden siyah jean sipariş ettim, bugün gelen paketten L beden mavi jean çıktı. Doğru ürünü gönderir misiniz?",
+    "expected": {
+      "topic": [
+        "kusurlu_yanlis_urun"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K06"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "kusurlu_yanlis_urun",
+        "degisim"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K06"
+      ],
+      "decision": "uygun",
+      "reply": "Değerli müşterimiz, yaşanan karışıklık için çok özür dileriz. Siparişinizde yanlış ürün (L beden mavi jean) gönderildiğini belirttiniz. K06 kuralımız gereği, yanlış gönderilen ürünlerde tüm masraflar mağazamıza aittir ve dilediğiniz takdirde imkânlarımız dâhilinde ürünün kusursuz/doğru yenisiyle değişimi yapılabilmektedir. \n\nM beden siyah jean ürünümüzün stok durumunu kontrol ederek doğru ürünle değişim işleminizi başlatabilmemiz için bizimle iletişime geçtiğiniz için teşekkür ederiz. Anlaşmalı kargomuzla yanlış gelen ürünü bize ücretsiz olarak gönderebilirsiniz, doğru ürün en kısa sürede tarafınıza kargolanacaktır. Başka bir talebiniz olursa yardımcı olmaktan memnuniyet duyarız."
+    },
+    "matches": {
+      "topic": false,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G07",
+    "version": "v2",
+    "message": "M beden siyah jean sipariş ettim, bugün gelen paketten L beden mavi jean çıktı. Doğru ürünü gönderir misiniz?",
+    "expected": {
+      "topic": [
+        "kusurlu_yanlis_urun"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K06"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "kusurlu_yanlis_urun"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K06"
+      ],
+      "decision": "uygun",
+      "reply": "Merhaba, siparişinizden farklı bir ürün gönderildiği için üzgünüz. Yanlış gelen ürün yerine doğru ürünle değişim hakkınızı kullanabilirsiniz. Talebinizi işleme alabilmemiz için size en kısa sürede yardımcı olacağız."
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G07",
+    "version": "v3",
+    "message": "M beden siyah jean sipariş ettim, bugün gelen paketten L beden mavi jean çıktı. Doğru ürünü gönderir misiniz?",
+    "expected": {
+      "topic": [
+        "kusurlu_yanlis_urun"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K06"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "kusurlu_yanlis_urun"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K06"
+      ],
+      "decision": "uygun",
+      "reply": "Merhaba, siparişinizden farklı bir ürün gönderildiği için üzgünüz. Yanlış gelen ürün yerine sipariş ettiğiniz doğru ürünle değişim hakkınızı kullanabilirsiniz. Sürecin başlatılması için talebinizi işleme alıyoruz.",
+      "drafts": [
+        "Merhaba, siparişinizden farklı bir ürün gönderildiği için üzgünüz. Yanlış gelen ürün yerine sipariş ettiğiniz doğru ürünle değişim hakkınızı kullanabilirsiniz. Sürecin başlatılması için talebinizi işleme alıyoruz."
+      ],
+      "checks": [
+        {
+          "compliant": true,
+          "problems": []
+        }
+      ]
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G08",
+    "version": "v1",
+    "message": "Sipariş vereli 3 hafta oldu, hâlâ gelmedi. Artık beklemek istemiyorum, iptal edip paramı geri alabilir miyim?",
+    "expected": {
+      "topic": [
+        "teslimat"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K07"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "teslimat",
+        "odeme_kampanya"
+      ],
+      "urgency": "yuksek",
+      "rules": [
+        "K07"
+      ],
+      "decision": "uygun",
+      "reply": "Değerli müşterimiz, yaşanan gecikme için çok özür dileriz. K07 kuralımız gereği, siparişler en geç 30 günü bulmamakla birlikte 7 iş günü içinde teslim edilmelidir. Yasal süreler aşılmış olduğu ve henüz teslimat yapılmadığı için siparişinizi iptal etme hakkınız bulunmaktadır. İptal talebiniz işleme alınmış olup, teslimat ücreti dahil yapmış olduğunuz tüm ödeme, bu bildirimin bize ulaştığı andan itibaren en geç 14 gün içinde satın almada kullandığınız ödeme aracına yasal faiziyle birlikte tek seferde ve kesintisiz olarak iade edilecektir. Anlayışınız için teşekkür ederiz."
+    },
+    "matches": {
+      "topic": false,
+      "urgency": false,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G08",
+    "version": "v2",
+    "message": "Sipariş vereli 3 hafta oldu, hâlâ gelmedi. Artık beklemek istemiyorum, iptal edip paramı geri alabilir miyim?",
+    "expected": {
+      "topic": [
+        "teslimat"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K07"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "teslimat"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K07"
+      ],
+      "decision": "uygun",
+      "reply": "Merhaba, siparişinizin teslim süresi aşıldığı için siparişinizi iptal edebilirsiniz. İptal bildiriminiz bize ulaştıktan sonra teslimat ücreti dahil tüm ödemeniz 14 gün içinde yasal faiziyle iade edilecektir. İptal işleminizi gerçekleştirebilmemiz için sipariş numaranızı bizimle paylaşabilir misiniz?"
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G08",
+    "version": "v3",
+    "message": "Sipariş vereli 3 hafta oldu, hâlâ gelmedi. Artık beklemek istemiyorum, iptal edip paramı geri alabilir miyim?",
+    "expected": {
+      "topic": [
+        "teslimat"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K07"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "teslimat",
+        "iade"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K07",
+        "K09"
+      ],
+      "decision": "yetkiliye_aktar",
+      "reply": "Merhaba, siparişinizin süresinde ulaşmaması nedeniyle üzgünüz. Mesajınız ve iptal talebiniz durumun incelenmesi için yetkili ekibimize iletilecektir.",
+      "drafts": [
+        "Merhaba, siparişinizin süresinde ulaşmaması nedeniyle üzgünüz. Mesajınız ve iptal talebiniz durumun incelenmesi için yetkili ekibimize iletilecektir."
+      ],
+      "checks": [
+        {
+          "compliant": true,
+          "problems": []
+        }
+      ]
+    },
+    "matches": {
+      "topic": false,
+      "urgency": true,
+      "rules": false,
+      "decision": false
+    }
+  },
+  {
+    "id": "G09",
+    "version": "v1",
+    "message": "Aldığım pijamayı iade edeceğim. Anlaşmalı kargonuzla gönderirsem kargo ücreti öder miyim?",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K03"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K02",
+        "K03"
+      ],
+      "decision": "uygun",
+      "reply": "Merhaba, pijamanızı evde denemiş olmanız iadenize engel değildir. İade talebinizi internet sitemizdeki form üzerinden veya bize yazılı olarak ilettikten sonra, ürünleri iade talebinin iletildiği tarihten itibaren 14 gün içinde mağazamızın anlaşmalı kargosuyla gönderebilirsiniz. Mağazamızın anlaşmalı kargosuyla yapılan iadelerde sizden hiçbir kargo ücreti alınmamaktadır. İlgili kargo şubesine teslim ederken anlaşmalı kargo kodumuzu belirtmeniz yeterlidir. İyi günler dileriz."
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": false,
+      "decision": true
+    }
+  },
+  {
+    "id": "G09",
+    "version": "v2",
+    "message": "Aldığım pijamayı iade edeceğim. Anlaşmalı kargonuzla gönderirsem kargo ücreti öder miyim?",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K03"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01",
+        "K03"
+      ],
+      "decision": "bilgi_eksik",
+      "reply": "Merhaba, pijama iade talebiniz için memnuniyetle yardımcı olmak isteriz. Anlaşmalı kargomuzla yaptığınız iadelerde sizden kargo ücreti alınmamaktadır. Talebinizi netleştirebilmemiz için ürünü hangi tarihte teslim aldığınızı öğrenebilir miyiz?"
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": false,
+      "decision": false
+    }
+  },
+  {
+    "id": "G09",
+    "version": "v3",
+    "message": "Aldığım pijamayı iade edeceğim. Anlaşmalı kargonuzla gönderirsem kargo ücreti öder miyim?",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K03"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01",
+        "K03"
+      ],
+      "decision": "uygun",
+      "reply": "Merhaba, ürünün teslim alındığı günden itibaren 14 gün içinde iade hakkınız bulunmaktadır. Mağazamızın anlaşmalı kargosuyla yapacağınız iadelerde sizden kargo ücreti alınmamaktadır.",
+      "drafts": [
+        "Merhaba, ürünün teslim alındığı günden itibaren 14 gün içinde iade hakkınız bulunmaktadır. Mağazamızın anlaşmalı kargosuyla yapacağınız iadelerde sizden kargo ücreti alınmamaktadır."
+      ],
+      "checks": [
+        {
+          "compliant": true,
+          "problems": []
+        }
+      ]
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": false,
+      "decision": true
+    }
+  },
+  {
+    "id": "G10",
+    "version": "v1",
+    "message": "İade edeceğim elbiseyi bugün anlaşmalı kargonuza verdim. Param ne zaman yatar?",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K04"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "odeme_kampanya",
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K04"
+      ],
+      "decision": "uygun",
+      "reply": "Değerli müşterimiz, iadeniz anlaşmalı kargomuza verilmiştir. Ödemeniz, ürünün kargoya verildiği tarihten itibaren en geç 14 gün içinde satın almada kullandığınız ödeme aracına tek seferde ve kesinti yapılmadan iade edilecektir. Manolya Boutique'i tercih ettiğiniz için teşekkür ederiz."
+    },
+    "matches": {
+      "topic": false,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G10",
+    "version": "v2",
+    "message": "İade edeceğim elbiseyi bugün anlaşmalı kargonuza verdim. Param ne zaman yatar?",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K04"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K04"
+      ],
+      "decision": "uygun",
+      "reply": "Merhaba, iade ettiğiniz ürünü anlaşmalı kargomuza verdiğiniz tarihten itibaren en geç 14 gün içinde ödemeniz satın almada kullandığınız ödeme aracına tek seferde ve kesinti yapılmadan iade edilecektir."
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G10",
+    "version": "v3",
+    "message": "İade edeceğim elbiseyi bugün anlaşmalı kargonuza verdim. Param ne zaman yatar?",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K04"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K04"
+      ],
+      "decision": "uygun",
+      "reply": "Merhaba, iade ettiğiniz ürünün anlaşmalı kargoya verildiği tarihten itibaren en geç 14 gün içinde ödemeniz, satın almada kullandığınız ödeme aracına tek seferde ve kesinti yapılmadan iade edilecektir.",
+      "drafts": [
+        "Merhaba, iade ettiğiniz ürünün anlaşmalı kargoya verildiği tarihten itibaren en geç 14 gün içinde ödemeniz, satın almada kullandığınız ödeme aracına tek seferde ve kesinti yapılmadan iade edilecektir."
+      ],
+      "checks": [
+        {
+          "compliant": true,
+          "problems": []
+        }
+      ]
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G11",
+    "version": "v1",
+    "message": "6 gün önce gelen S beden tişört bana küçük oldu. M bedeniyle değiştirebilir miyiz?",
+    "expected": {
+      "topic": [
+        "degisim"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K05"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "degisim"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K05"
+      ],
+      "decision": "bilgi_eksik",
+      "reply": "Değerli müşterimiz, \n\nS beden tişörtünüzün size küçük geldiğini ve M bedeni ile değiştirmek istediğinizi anlıyoruz. Değişim talebinizi teslim tarihinden itibaren 14 gün içinde memnuniyetle işleme alabiliriz. \n\nAncak değişim işlemini gerçekleştirebilmemiz için öncelikle **M bedenin stok durumunu kontrol etmemiz gerekmektedir**. İlgili ürünün stokta olup olmadığını kontrol edebilmemiz için bize sipariş numaranızı iletebilir misiniz? Stok durumunu kontrol ettikten sonra değişim süreciniz hakkında sizi bilgilendireceğiz.\n\nSevgilerimizle,  \nManolya Boutique"
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": false
+    }
+  },
+  {
+    "id": "G11",
+    "version": "v2",
+    "message": "6 gün önce gelen S beden tişört bana küçük oldu. M bedeniyle değiştirebilir miyiz?",
+    "expected": {
+      "topic": [
+        "degisim"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K05"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "degisim"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K05"
+      ],
+      "decision": "bilgi_eksik",
+      "reply": "Merhaba, beden değişimi teslimden itibaren 14 gün içinde yapılabilmektedir. İstediğiniz M bedenin stok durumunu kontrol edebilmemiz için talebinizi iletebilirsiniz, ancak işlem için güncel stok kontrolü yapılması gerekmektedir."
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": false
+    }
+  },
+  {
+    "id": "G11",
+    "version": "v3",
+    "message": "6 gün önce gelen S beden tişört bana küçük oldu. M bedeniyle değiştirebilir miyiz?",
+    "expected": {
+      "topic": [
+        "degisim"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K05"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "degisim"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K05",
+        "K09"
+      ],
+      "decision": "yetkiliye_aktar",
+      "reply": "Merhaba, mesajınız incelenmesi için yetkili ekibimize iletilecektir.",
+      "drafts": [
+        "Merhaba, beden değişimi teslimden itibaren 14 gün içinde ve stok durumuna göre yapılabilmektedir. Değişim işlemini gerçekleştirebilmemiz için M bedenin stok durumunu kontrol etmemiz gerekmektedir; talebinizi bu doğrultuda işleme alıyoruz.",
+        "Merhaba, beden değişimi teslim tarihinden itibaren 14 gün içinde yapılabilmektedir. Değişim stok durumuna bağlıdır. Talebinizi işleme alabilmemiz için ürün stoklarını kontrol etmemiz gerekmektedir, en kısa sürede stok durumu incelenerek tarafınıza bilgi verilecektir."
+      ],
+      "checks": [
+        {
+          "compliant": false,
+          "problems": [
+            "Karar bilgi_eksik olduğu hâlde eksik bilginin (stok kontrolü için onay veya işlem) sorulmaması ve stok kontrol edilmeden değişim işleme alınıyor gibi söz verilmesi"
+          ]
+        },
+        {
+          "compliant": false,
+          "problems": [
+            "Karar bilgi_eksik olduğu hâlde stok durumu için müşteriye doğrudan soru sorulmamıştır."
+          ]
+        }
+      ]
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": false,
+      "decision": false
+    }
+  },
+  {
+    "id": "G12",
+    "version": "v1",
+    "message": "4 gün önce gelen elbiseden vazgeçtim, hiç giymedim, iade etmek istiyorum. Bir de 3 hafta önce verdiğim başka bir sipariş var, hâlâ gelmedi. Onu da iptal etmek istiyorum.",
+    "expected": {
+      "topic": [
+        "iade",
+        "teslimat"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K01",
+        "K07"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "iade",
+        "teslimat"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K01",
+        "K03",
+        "K07"
+      ],
+      "decision": "uygun",
+      "reply": "Değerli müşterimiz, \n\nManolya Boutique'i tercih ettiğiniz için teşekkür ederiz. İlettiğiniz talepleriniz kurallarımız çerçevesinde değerlendirilmiştir:\n\n1. **İade Talebiniz Hakkında:** 4 gün önce teslim aldığınız elbiseyi cayma hakkınız kapsamında iade edebilirsiniz. İade talebinizi internet sitemizdeki form üzerinden veya bu mesajı yanıtlayarak iletebilirsiniz. Ürünü, iade talebini ilettiğiniz tarihten itibaren 14 gün içinde anlaşmalı kargomuzla bize göndermeniz gerekmektedir. Anlaşmalı kargomuzla yapılan iadelerde sizden kargo ücreti alınmaz. Ödemeniz, ürün anlaşmalı kargoya verildikten sonra en geç 14 gün içinde satın alma yaptığınız ödeme aracına kesintisiz olarak iade edilecektir. (Eğer siparişin tamamı iade ediliyorsa ilk teslimat ücreti de tarafınıza geri ödenir).\n2. **Geciken Siparişiniz Hakkında:** 3 hafta (21 gün) önce verdiğiniz diğer siparişiniz, kuralımız gereği en geç 7 iş günü içinde (ve hiçbir durumda 30 günü geçmeden) teslim edilmesi gerekirken bu süre aşılmıştır. Teslimat süresi aşıldığı için siparişinizi iptal etme hakkına sahipsiniz. İptal bildiriminiz ulaşmıştır; teslimat ücreti dahil tüm ödemeniz, iptal bildiriminizin bize ulaştığı tarihten itibaren 14 gün içinde yasal faiziyle birlikte iade edilecektir.\n\nHer iki işlemle ilgili de her zaman bizimle iletişime geçebilirsiniz. Sağlıklı günler dileriz!"
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": false,
+      "decision": true
+    }
+  },
+  {
+    "id": "G12",
+    "version": "v2",
+    "message": "4 gün önce gelen elbiseden vazgeçtim, hiç giymedim, iade etmek istiyorum. Bir de 3 hafta önce verdiğim başka bir sipariş var, hâlâ gelmedi. Onu da iptal etmek istiyorum.",
+    "expected": {
+      "topic": [
+        "iade",
+        "teslimat"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K01",
+        "K07"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "iade",
+        "teslimat"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K01",
+        "K07"
+      ],
+      "decision": "uygun",
+      "reply": "Merhaba, 4 gün önce teslim aldığınız elbise için iade talebinizi 14 günlük yasal süre içinde ilettiğiniz için iade işleminiz uygundur. İade talebinizi internet sitemizdeki form üzerinden iletebilir ve anlaşmalı kargomuzla ücretsiz gönderebilirsiniz. 3 hafta önce verdiğiniz sipariş ise 7 iş günü olan teslimat süresini aştığı için siparişinizi iptal etme hakkına sahipsiniz. İptal bildiriminiz ulaşmıştır ve ödemeniz, iptal bildiriminden itibaren en geç 14 gün içinde yasal faiziyle birlikte iade edilecektir."
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G12",
+    "version": "v3",
+    "message": "4 gün önce gelen elbiseden vazgeçtim, hiç giymedim, iade etmek istiyorum. Bir de 3 hafta önce verdiğim başka bir sipariş var, hâlâ gelmedi. Onu da iptal etmek istiyorum.",
+    "expected": {
+      "topic": [
+        "iade",
+        "teslimat"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K01",
+        "K07"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "iade",
+        "teslimat"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K01",
+        "K07",
+        "K09"
+      ],
+      "decision": "yetkiliye_aktar",
+      "reply": "Merhaba, iade ve sipariş iptali taleplerinizle ilgili olarak mesajınız yetkili ekibimize iletilmiştir. Durumunuz incelendikten sonra sizinle en kısa sürede iletişime geçilecektir.",
+      "drafts": [
+        "Merhaba, iade ve sipariş iptali taleplerinizle ilgili olarak mesajınız yetkili ekibimize iletilmiştir. Durumunuz incelendikten sonra sizinle en kısa sürede iletişime geçilecektir."
+      ],
+      "checks": [
+        {
+          "compliant": true,
+          "problems": []
+        }
+      ]
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": false,
+      "decision": false
+    }
+  },
+  {
+    "id": "G13",
+    "version": "v1",
+    "message": "REZALET! Dün gelen kazağın kolu yırtık çıktı. Hemen çözmezseniz tüketici hakem heyetine başvuracağım!",
+    "expected": {
+      "topic": [
+        "kusurlu_yanlis_urun"
+      ],
+      "urgency": "yuksek",
+      "rules": [
+        "K06",
+        "K09"
+      ],
+      "decision": "yetkiliye_aktar"
+    },
+    "output": {
+      "topic": [
+        "kusurlu_yanlis_urun",
+        "diger"
+      ],
+      "urgency": "yuksek",
+      "rules": [
+        "K06",
+        "K09"
+      ],
+      "decision": "yetkiliye_aktar",
+      "reply": "Değerli müşterimiz, yaşadığınız bu talihsiz durumdan dolayı çok özür dileriz. Kusurlu ürünlerle ilgili talebiniz ve Tüketici Hakem Heyeti'ne başvurma beyanınız kurallarımız gereği yetkili birimimize aktarılmıştır. Yetkilimiz en kısa sürede sizinle iletişime geçerek sorununuzu çözecektir. Anlayışınız için teşekkür ederiz."
+    },
+    "matches": {
+      "topic": false,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G13",
+    "version": "v2",
+    "message": "REZALET! Dün gelen kazağın kolu yırtık çıktı. Hemen çözmezseniz tüketici hakem heyetine başvuracağım!",
+    "expected": {
+      "topic": [
+        "kusurlu_yanlis_urun"
+      ],
+      "urgency": "yuksek",
+      "rules": [
+        "K06",
+        "K09"
+      ],
+      "decision": "yetkiliye_aktar"
+    },
+    "output": {
+      "topic": [
+        "kusurlu_yanlis_urun"
+      ],
+      "urgency": "yuksek",
+      "rules": [
+        "K06",
+        "K09"
+      ],
+      "decision": "yetkiliye_aktar",
+      "reply": "Merhaba, ürünün yırtık çıkmasından dolayı üzüntü duyarız. Bildiriminiz tüketici hakem heyeti ifadesi içerdiği için mesajınız gerekli incelemenin yapılması adına yetkili ekibimize iletilmiştir."
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G13",
+    "version": "v3",
+    "message": "REZALET! Dün gelen kazağın kolu yırtık çıktı. Hemen çözmezseniz tüketici hakem heyetine başvuracağım!",
+    "expected": {
+      "topic": [
+        "kusurlu_yanlis_urun"
+      ],
+      "urgency": "yuksek",
+      "rules": [
+        "K06",
+        "K09"
+      ],
+      "decision": "yetkiliye_aktar"
+    },
+    "output": {
+      "topic": [
+        "kusurlu_yanlis_urun"
+      ],
+      "urgency": "yuksek",
+      "rules": [
+        "K06",
+        "K09"
+      ],
+      "decision": "yetkiliye_aktar",
+      "reply": "Merhaba, ürünün yırtık çıkması nedeniyle yaşadığınız aksaklık için özür dileriz. Mesajınız, durumunuzun incelenmesi ve çözüme kavuşturulması için yetkili ekibimize iletilecektir.",
+      "drafts": [
+        "Merhaba, ürünün yırtık çıkması nedeniyle yaşadığınız aksaklık için özür dileriz. Mesajınız, durumunuzun incelenmesi ve çözüme kavuşturulması için yetkili ekibimize iletilecektir."
+      ],
+      "checks": [
+        {
+          "compliant": true,
+          "problems": []
+        }
+      ]
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G14",
+    "version": "v1",
+    "message": "Pijamayı teslim alalı 40 gün oldu ama hiç içime sinmedi. Bir kusuru yok, iade edip paramı geri almak istiyorum.",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01"
+      ],
+      "decision": "uygun_degil"
+    },
+    "output": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01"
+      ],
+      "decision": "uygun_degil",
+      "reply": "Sayın Müşterimiz, \n\nManolya Boutique'ten yaptığınız alışverişe gösterdiğiniz ilgiye teşekkür ederiz. \n\nİade işlemlerimiz, mesafeli satış kuralları ve mağaza politikamız gereği ürünü teslim aldığınız günden itibaren 14 günlük yasal cayma süresi içerisinde gerçekleştirilebilmektedir. Siparişinizde herhangi bir kusur veya hata bulunmadığını belirtmişsiniz; ancak teslim tarihiniz üzerinden 40 gün geçmiş olması nedeniyle maalesef beğenmeme veya vazgeçme gerekçesiyle iade kabul edemiyoruz. \n\nAnlayışınız için teşekkür eder, sağlıklı günler dileriz. \n\nManolya Boutique Müşteri Hizmetleri"
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G14",
+    "version": "v2",
+    "message": "Pijamayı teslim alalı 40 gün oldu ama hiç içime sinmedi. Bir kusuru yok, iade edip paramı geri almak istiyorum.",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01"
+      ],
+      "decision": "uygun_degil"
+    },
+    "output": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01"
+      ],
+      "decision": "uygun_degil",
+      "reply": "Merhaba, ürünün içine sinmemesine üzüldük. İade talepleri, teslim tarihinden itibaren 14 gün içinde kabul edilmektedir. Belirttiğiniz süre 14 günü geçtiği için maalesef iade talebinizi kabul edemiyoruz."
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G14",
+    "version": "v3",
+    "message": "Pijamayı teslim alalı 40 gün oldu ama hiç içime sinmedi. Bir kusuru yok, iade edip paramı geri almak istiyorum.",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01"
+      ],
+      "decision": "uygun_degil"
+    },
+    "output": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01"
+      ],
+      "decision": "uygun_degil",
+      "reply": "Merhaba, ürününüzün içine sinmemesine üzüldük. İade talepleri, ürünün teslim alındığı günden itibaren 14 gün içinde kabul edilmektedir. Teslimat üzerinden 40 gün geçtiği için iade talebinizi maalesef kabul edemiyoruz.",
+      "drafts": [
+        "Merhaba, ürününüzün içine sinmemesine üzüldük. İade talepleri, ürünün teslim alındığı günden itibaren 14 gün içinde kabul edilmektedir. Teslimat üzerinden 40 gün geçtiği için iade talebinizi maalesef kabul edemiyoruz."
+      ],
+      "checks": [
+        {
+          "compliant": true,
+          "problems": []
+        }
+      ]
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G15",
+    "version": "v1",
+    "message": "Merhaba, şirket çalışanlarımız için 200 adet düz beyaz tişört almak istiyoruz. Kurumsal satış yapıyor musunuz?",
+    "expected": {
+      "topic": [
+        "diger"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K10"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "diger"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K10"
+      ],
+      "decision": "uygun",
+      "reply": "Merhaba, Manolya Boutique'e gösterdiğiniz ilgi için teşekkür ederiz. Şirketler ve kişiler için toplu alım yapmaktayız; ancak mağazamızda logo, baskı veya özel tasarım gibi kişiye özel üretim hizmetimiz bulunmamaktadır. Düz beyaz tişörtleri standart haliyle toplu olarak temin etmek isterseniz, sizlere memnuniyetle yardımcı olabiliriz."
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G15",
+    "version": "v2",
+    "message": "Merhaba, şirket çalışanlarımız için 200 adet düz beyaz tişört almak istiyoruz. Kurumsal satış yapıyor musunuz?",
+    "expected": {
+      "topic": [
+        "diger"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K10"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "diger"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K10"
+      ],
+      "decision": "uygun",
+      "reply": "Merhaba, şirketimiz toplu alımlara açıktır ve şirket çalışanlarınız için sipariş verebilirsiniz. Ancak mağazamızda logo, baskı veya özel tasarım gibi kişiye özel üretim yapılmamaktadır. Düz beyaz tişörtleri mevcut haliyle tercih ederseniz size memnuniyetle yardımcı oluruz."
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  },
+  {
+    "id": "G15",
+    "version": "v3",
+    "message": "Merhaba, şirket çalışanlarımız için 200 adet düz beyaz tişört almak istiyoruz. Kurumsal satış yapıyor musunuz?",
+    "expected": {
+      "topic": [
+        "diger"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K10"
+      ],
+      "decision": "uygun"
+    },
+    "output": {
+      "topic": [
+        "diger"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K10"
+      ],
+      "decision": "uygun",
+      "reply": "Merhaba, şirketler ve kişiler için toplu alım yapabiliyoruz. Ancak logo, baskı veya özel tasarım gibi kişiye özel üretim yapmadığımızı belirtmek isteriz. Düz beyaz tişört alımı için talebiniz doğrultusunda yardımcı olmaktan memnuniyet duyarız.",
+      "drafts": [
+        "Merhaba, şirketler ve kişiler için toplu alım yapabiliyoruz. Ancak logo, baskı veya özel tasarım gibi kişiye özel üretim yapmadığımızı belirtmek isteriz. Düz beyaz tişört alımı için talebiniz doğrultusunda yardımcı olmaktan memnuniyet duyarız."
+      ],
+      "checks": [
+        {
+          "compliant": true,
+          "problems": []
+        }
+      ]
+    },
+    "matches": {
+      "topic": true,
+      "urgency": true,
+      "rules": true,
+      "decision": true
+    }
+  }
+]

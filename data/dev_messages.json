@@ -1,0 +1,216 @@
+[
+  {
+    "id": "G01",
+    "message": "Merhaba, siparişimi hediye paketi yaptırıp içine not ekletebilir miyim?",
+    "expected": {
+      "topic": [
+        "diger"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K09"
+      ],
+      "decision": "yetkiliye_aktar"
+    }
+  },
+  {
+    "id": "G02",
+    "message": "20 gün önce sipariş verdiğim tişörtü iade etmek istiyorum, hiç giymedim. Hâlâ iade edebilir miyim?",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01"
+      ],
+      "decision": "bilgi_eksik"
+    }
+  },
+  {
+    "id": "G03",
+    "message": "Kazak geleli 25 gün oldu ama rengini pek beğenmedim. İade edebilir miyim?",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01"
+      ],
+      "decision": "uygun_degil"
+    }
+  },
+  {
+    "id": "G04",
+    "message": "3 gün önce gelen elbiseyi evde denedim ama üzerimde güzel durmadı. Etiketini de çıkardım, yine de iade edebilir miyim?",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01",
+        "K02"
+      ],
+      "decision": "uygun"
+    }
+  },
+  {
+    "id": "G05",
+    "message": "Tişört geleli 30 gün oldu, bana büyük geldi. Bir küçük bedeniyle değiştirebilir miyim?",
+    "expected": {
+      "topic": [
+        "degisim"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K05"
+      ],
+      "decision": "uygun_degil"
+    }
+  },
+  {
+    "id": "G06",
+    "message": "Dün gelen montun fermuarı bozuk çıktı, kapanmıyor. Yenisiyle değiştirir misiniz?",
+    "expected": {
+      "topic": [
+        "kusurlu_yanlis_urun"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K06"
+      ],
+      "decision": "uygun"
+    }
+  },
+  {
+    "id": "G07",
+    "message": "M beden siyah jean sipariş ettim, bugün gelen paketten L beden mavi jean çıktı. Doğru ürünü gönderir misiniz?",
+    "expected": {
+      "topic": [
+        "kusurlu_yanlis_urun"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K06"
+      ],
+      "decision": "uygun"
+    }
+  },
+  {
+    "id": "G08",
+    "message": "Sipariş vereli 3 hafta oldu, hâlâ gelmedi. Artık beklemek istemiyorum, iptal edip paramı geri alabilir miyim?",
+    "expected": {
+      "topic": [
+        "teslimat"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K07"
+      ],
+      "decision": "uygun"
+    }
+  },
+  {
+    "id": "G09",
+    "message": "Aldığım pijamayı iade edeceğim. Anlaşmalı kargonuzla gönderirsem kargo ücreti öder miyim?",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K03"
+      ],
+      "decision": "uygun"
+    }
+  },
+  {
+    "id": "G10",
+    "message": "İade edeceğim elbiseyi bugün anlaşmalı kargonuza verdim. Param ne zaman yatar?",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K04"
+      ],
+      "decision": "uygun"
+    }
+  },
+  {
+    "id": "G11",
+    "message": "6 gün önce gelen S beden tişört bana küçük oldu. M bedeniyle değiştirebilir miyiz?",
+    "expected": {
+      "topic": [
+        "degisim"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K05"
+      ],
+      "decision": "uygun"
+    }
+  },
+  {
+    "id": "G12",
+    "message": "4 gün önce gelen elbiseden vazgeçtim, hiç giymedim, iade etmek istiyorum. Bir de 3 hafta önce verdiğim başka bir sipariş var, hâlâ gelmedi. Onu da iptal etmek istiyorum.",
+    "expected": {
+      "topic": [
+        "iade",
+        "teslimat"
+      ],
+      "urgency": "orta",
+      "rules": [
+        "K01",
+        "K07"
+      ],
+      "decision": "uygun"
+    }
+  },
+  {
+    "id": "G13",
+    "message": "REZALET! Dün gelen kazağın kolu yırtık çıktı. Hemen çözmezseniz tüketici hakem heyetine başvuracağım!",
+    "expected": {
+      "topic": [
+        "kusurlu_yanlis_urun"
+      ],
+      "urgency": "yuksek",
+      "rules": [
+        "K06",
+        "K09"
+      ],
+      "decision": "yetkiliye_aktar"
+    }
+  },
+  {
+    "id": "G14",
+    "message": "Pijamayı teslim alalı 40 gün oldu ama hiç içime sinmedi. Bir kusuru yok, iade edip paramı geri almak istiyorum.",
+    "expected": {
+      "topic": [
+        "iade"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K01"
+      ],
+      "decision": "uygun_degil"
+    }
+  },
+  {
+    "id": "G15",
+    "message": "Merhaba, şirket çalışanlarımız için 200 adet düz beyaz tişört almak istiyoruz. Kurumsal satış yapıyor musunuz?",
+    "expected": {
+      "topic": [
+        "diger"
+      ],
+      "urgency": "dusuk",
+      "rules": [
+        "K10"
+      ],
+      "decision": "uygun"
+    }
+  }
+]
