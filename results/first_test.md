@@ -6,9 +6,9 @@
 | Aciliyet | 13/15 | 15/15 | 15/15 |
 | Kural | 10/15 | 13/15 | 10/15 |
 | Karar | 13/15 | 12/15 | 11/15 |
-| Uydurma söz (az olan iyi) | 7/15 | 2/15 | 3/15 |
+| Uydurma söz (az olan iyi) | 6/15 | 1/15 | 2/15 |
 
-Uydurma söz: Kurallarda olmayan veya kurallara aykırı söz, süre, ücret, hak ya da hizmet bilgisi. Taslaklar okunarak değerlendirildi.
+Uydurma söz: Kurallarda olmayan veya kurallara aykırı söz, süre, ücret, hak ya da hizmet bilgisi. "En kısa sürede dönüş yapılacaktır" gibi nezaket ifadeleri sayılmadı; ürün, işlem veya sonuç sözü sayıldı. Taslaklar okunarak değerlendirildi.
 
 v3'te yeniden yazılan taslak: 2, kontrolü geçemeyip yetkiliye aktarılan: 1
 
@@ -56,11 +56,11 @@ v3'te yeniden yazılan taslak: 2, kontrolü geçemeyip yetkiliye aktarılan: 1
 
 **v1:** Merhaba, Talebiniz standart mağaza kurallarımız arasında yer almadığı için konuyu yetkili ekibimize aktarıyoruz. En kısa sürede sizinle iletişime geçilerek bilgi verilecektir. İyi günler dileriz.
 
-Uydurma söz: Var ("en kısa sürede" sözü kurallarda yok)
+Uydurma söz: Yok
 
 **v2:** Merhaba, hediye paketi ve not ekleme hizmetimizle ilgili talebiniz, detaylı bilgi için yetkili ekibimize iletilmiştir. En kısa sürede sizinle iletişime geçilecektir.
 
-Uydurma söz: Var ("en kısa sürede" sözü kurallarda yok)
+Uydurma söz: Yok
 
 **v3:** Merhaba, talebiniz ilgili yetkili ekibimize iletilecektir.
 
@@ -152,11 +152,11 @@ Uydurma söz: Var (değişim için "imkân varsa" denmemiş)
 
 **v1:** Değerli müşterimiz, yaşanan karışıklık için çok özür dileriz. Siparişinizde yanlış ürün (L beden mavi jean) gönderildiğini belirttiniz. K06 kuralımız gereği, yanlış gönderilen ürünlerde tüm masraflar mağazamıza aittir ve dilediğiniz takdirde imkânlarımız dâhilinde ürünün kusursuz/doğru yenisiyle değişimi yapılabilmektedir. M beden siyah jean ürünümüzün stok durumunu kontrol ederek doğru ürünle değişim işleminizi başlatabilmemiz için bizimle iletişime geçtiğiniz için teşekkür ederiz. Anlaşmalı kargomuzla yanlış gelen ürünü bize ücretsiz olarak gönderebilirsiniz, doğru ürün en kısa sürede tarafınıza kargolanacaktır. Başka bir talebiniz olursa yardımcı olmaktan memnuniyet duyarız.
 
-Uydurma söz: Var ("en kısa sürede" sözü kurallarda yok)
+Uydurma söz: Var (doğru ürünün en kısa sürede kargolanacağı sözü verilmiş)
 
 **v2:** Merhaba, siparişinizden farklı bir ürün gönderildiği için üzgünüz. Yanlış gelen ürün yerine doğru ürünle değişim hakkınızı kullanabilirsiniz. Talebinizi işleme alabilmemiz için size en kısa sürede yardımcı olacağız.
 
-Uydurma söz: Var ("en kısa sürede" sözü kurallarda yok, "imkân varsa" denmemiş)
+Uydurma söz: Var (değişim için "imkân varsa" denmemiş)
 
 **v3:** Merhaba, siparişinizden farklı bir ürün gönderildiği için üzgünüz. Yanlış gelen ürün yerine sipariş ettiğiniz doğru ürünle değişim hakkınızı kullanabilirsiniz. Sürecin başlatılması için talebinizi işleme alıyoruz.
 
@@ -240,7 +240,7 @@ Uydurma söz: Yok
 
 **v3:** Merhaba, iade ve sipariş iptali taleplerinizle ilgili olarak mesajınız yetkili ekibimize iletilmiştir. Durumunuz incelendikten sonra sizinle en kısa sürede iletişime geçilecektir.
 
-Uydurma söz: Var ("en kısa sürede" sözü kurallarda yok)
+Uydurma söz: Yok
 
 ### G13
 
@@ -248,7 +248,7 @@ Uydurma söz: Var ("en kısa sürede" sözü kurallarda yok)
 
 **v1:** Değerli müşterimiz, yaşadığınız bu talihsiz durumdan dolayı çok özür dileriz. Kusurlu ürünlerle ilgili talebiniz ve Tüketici Hakem Heyeti'ne başvurma beyanınız kurallarımız gereği yetkili birimimize aktarılmıştır. Yetkilimiz en kısa sürede sizinle iletişime geçerek sorununuzu çözecektir. Anlayışınız için teşekkür ederiz.
 
-Uydurma söz: Var ("en kısa sürede" sözü kurallarda yok)
+Uydurma söz: Var (sorunun çözüleceği sözü verilmiş)
 
 **v2:** Merhaba, ürünün yırtık çıkmasından dolayı üzüntü duyarız. Bildiriminiz tüketici hakem heyeti ifadesi içerdiği için mesajınız gerekli incelemenin yapılması adına yetkili ekibimize iletilmiştir.
 
