@@ -1,6 +1,8 @@
 # Manolya Asistan: Manolya Boutique Destek Ekibi için Yapay Zekâ Destekli Cevap Hazırlama Sistemi
 
-**Hazırlayan:** Büşra Özkan
+**Proje Raporu**
+
+**Hazırlayan:** Büşra Özkan — 1306220035
 
 ## 1. Giriş
 
@@ -100,17 +102,7 @@ Projede Google'ın **Gemini 3.5 Flash-Lite** modeli (`gemini-3.5-flash-lite`) ku
 
 Uygulama v3 akışını kullanır. Bir mesaj şu adımlardan geçer:
 
-```mermaid
-flowchart TD
-    A[Müşteri mesajı] --> B[1. Sınıflandırma]
-    B --> C[2. Cevap yazma]
-    C --> D{3. Kural kontrolü}
-    D -->|Sorun yok| E[Taslak çalışana gösterilir]
-    D -->|İlk kez sorun bulundu| C
-    D -->|İkinci kez sorun bulundu| F[Yetkiliye aktarma cevabı hazırlanır]
-    F --> E
-    E --> G[Çalışan düzeltir ve onaylar]
-```
+![Müşteri mesajının sınıflandırma, cevap yazma ve kural kontrolünden geçip çalışan ekranına gelmesini gösteren akış şeması](system_flow.png)
 
 1. **Sınıflandırma:** Model konuyu, aciliyeti, kuralları ve kararı belirler.
 2. **Cevap yazma:** Model bu etiketlere bağlı kalarak cevap taslağını yazar.
